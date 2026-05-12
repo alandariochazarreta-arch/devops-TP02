@@ -5,7 +5,7 @@ Configuración de un usuario de sistema con permisos granulares para deploy auto
 ## Escenario
 
 Usuario `devops-deploy` que puede ejecutar scripts y escribir logs, pero **no puede modificar archivos de configuración** ni usar sudo. Patrón real usado en pipelines CI/CD.
-```
+
 ## Modelo de permisos
 
 | Recurso | Propietario | Grupo | Permisos | devops-deploy puede |
@@ -13,7 +13,7 @@ Usuario `devops-deploy` que puede ejecutar scripts y escribir logs, pero **no pu
 | `/opt/deploy-app/scripts` | devops-deploy | deploy-team | 750 | leer + ejecutar |
 | `/opt/deploy-app/logs` | devops-deploy | deploy-team | 770 | leer + escribir |
 | `/opt/deploy-app/config` | root | deploy-team | 750 | solo leer |
-```
+
 ```
 ## Uso
 
